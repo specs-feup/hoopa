@@ -10,6 +10,7 @@
     "build:watch": "tsc --watch",
     "lint": "eslint .",
     "docs": "typedoc",
+    "test": "npm run test:predefined-tasks",
     "bench:apps": "clava dist/test/TestAppsSuite.js -ncg",
     "test:single-hotspot": "clava classic dist/test/TestSingleHotspot.js -p inputs/edgedetect/edge_detect.cpp -ncg",
     "test:predefined-tasks": "clava classic dist/test/TestPredefinedTasks.js -p inputs/edgedetect/edge_detect.cpp -ncg",
@@ -37,8 +38,8 @@
   "dependencies": {
     "@specs-feup/clava": "^3.0.8",
     "@specs-feup/clava-code-transforms": "^1.0.0",
-    "@specs-feup/clava-vitis-integration": "^1.0.0",
-    "@specs-feup/extended-task-graph": "^1.0.0",
+    "@specs-feup/clava-vitis-integration": "^1.1.0",
+    "@specs-feup/extended-task-graph": "^1.1.0",
     "@specs-feup/lara": "^3.0.5",
     "chalk": "^5.3.0",
     "csv-parser": "^3.2.0",
